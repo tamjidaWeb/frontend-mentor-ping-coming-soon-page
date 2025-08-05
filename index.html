@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body >
+    <div class="mx-auto min-h-screen flex items-center text-center justify-center">
+        <div class=" flex-col ">
+            <img class="mx-auto" src="assets/images/logo.svg" alt="">
+            <h1 class="text-[#969696] text-4xl mt-10">  We are launching <span class="font-bold text-black">soon!</span></h1>
+            <p class="pt-3">  Subscribe and get notified</p>
+           <div class="pt-7">
+             <input id="email-input" class=" py-2 rounded-full border-gray-400 px-16" type="email" placeholder="Your email address">
+            <button id="notify-btn" class="py-2 border-none  px-6 rounded-full bg-blue-600"><span class="text-white">Notify Me</span></button>
+          <div  id="div-container" class="mt-2">
+            <!-- This is where the message will be displayed -->
+
+          </div>
+        </div>
+            <img class="w-[456px] pt-8" src="assets/images/illustration-dashboard.png" alt="">
+
+            <div class="mt-7 flex items-center justify-center gap-4 ">
+               <span class="rounded-full border w-6 h-6 flex items-center justify-center border-gray-400">
+                 <i class="fa-brands fa-facebook text-blue-700"></i>
+               </span>
+               <span class="rounded-full border w-6 h-6 flex items-center justify-center border-gray-400">
+                <i class="fa-brands fa-twitter text-blue-700"></i>
+               </span>
+               <span class="rounded-full border w-6 h-6 flex items-center justify-center border-gray-400">
+                <i class="fa-brands fa-instagram text-blue-700"></i>
+               </span>
+            </div>
+            <p class="pt-3 text-sm text-[#969696]">Copyright Ping. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script src="ping.js"></script>
+</body>
+</html>
